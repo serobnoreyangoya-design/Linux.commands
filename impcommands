@@ -1,0 +1,1 @@
+nmcli dev wifi show-password   -info abot Wi-Fi
